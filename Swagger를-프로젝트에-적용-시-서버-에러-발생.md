@@ -3,7 +3,8 @@
 - 프로젝트에 Springfox Boot Starter 3.0.0 적용 시 에러가 발생했다.<br>(현재 프로젝트의 'org.springframework.boot' version 2.7.3)
 ```
 org.springframework.context.ApplicationContextException: Failed to start bean 'documentationPluginsBootstrapper'; nested exception is java.lang.NullPointerException
-```
+```  
+[프로젝트에 적용한 Swagger](https://mvnrepository.com/artifact/io.springfox/springfox-boot-starter)  
 # Cause of the Problem 1
 - Spring Boot version 2.6 이후 spring.mvc.pathmatch.matching-strategy 값이 ant_apth_matcher에서 path_pattern_parser로 변경되었다.
 

@@ -15,8 +15,9 @@
 
 # Result of the Problem 1
 - Postman에서 UserController의 logout이 정상 작동한다.
-![](https://i.imgur.com/04STloZ.png)<br><br>
-![](https://i.imgur.com/qFnTbbG.png)
+![](https://i.imgur.com/eN6LNHX.png)<br><br>
+![](https://i.imgur.com/04STloZ.png)
+
 
 # Reference of the Problem 1
 - 없음.

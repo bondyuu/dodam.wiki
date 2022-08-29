@@ -4,7 +4,7 @@
 ![](https://i.imgur.com/cmRvNIZ.png)
 
 # Cause of the Problem 1
-- Request-Headers에서 Refresh-Token이 입력되지 않았다.<br>
+- Request Headers에서 Refresh-Token이 입력되지 않았다.<br>
 ![](https://i.imgur.com/2vVFqO8.png)
 
 # Solution of the Problem 1

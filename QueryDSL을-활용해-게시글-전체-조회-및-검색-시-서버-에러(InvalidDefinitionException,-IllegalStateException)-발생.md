@@ -35,7 +35,7 @@
 
 
 # Result of the Problem 2
-- 아래 그림과 같이 application/json 타입으로 출력한다.<br>
+- 아래 그림과 같이 application/json 타입으로 정상 출력된다.<br>
 ![](https://i.imgur.com/TatqgiM.png)
 
 # Reference of the Problem 2

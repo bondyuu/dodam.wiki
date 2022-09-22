@@ -1,11 +1,11 @@
 # Trouble Shooting
 # Problem 1
-- build.gradle에 Redisson dependecy 적용 시 Swagger dependency와 충돌(ApplicationContextException).<br>
-![](https://i.imgur.com/DCtfM1u.png)<br>
+- build.gradle에 Redisson dependecy 적용 시 Swagger dependency와 충돌(ApplicationContextException).<br><br>
+![](https://i.imgur.com/DCtfM1u.png)<br><br>
 ![](https://i.imgur.com/RBPwgr4.png)
 
 # Cause of the Problem 1
-- Dodam 프로젝트에서 사용하고 있는 Spring Boot의 버전이 2.6.3이다.<br>
+- Dodam 프로젝트에서 사용하고 있는 Spring Boot의 버전이 2.6.3이다.<br><br>
 ![](https://i.imgur.com/k0TT5q2.png)
 
 - Swagger를 설정하기 위한 라이브러리에는 Spring-Fox와 Spring-Doc 2가지가 있다. 
@@ -22,7 +22,7 @@
 - 방법 3을 사용해 문제를 해결했다. 
 - 아래의 링크에 들어가 WebMvcRequestHandlerProvider.java를 복사하고, 패키지 springfox.documentation.spring.web.plugins를 생성해 이곳에 파일을 작성한다.
 - https://github.com/springfox/springfox/blob/master/springfox-spring-webmvc/src/main/java/springfox/documentation/spring/web/plugins/WebMvcRequestHandlerProvider.java
-- 63번째 라인을 this.handlerMappings = handlerMappings.stream().filter(mapping -> mapping.getPatternParser() == null).collect(Collectors.toList());으로 변경한다.<br>
+- 63번째 라인을 this.handlerMappings = handlerMappings.stream().filter(mapping -> mapping.getPatternParser() == null).collect(Collectors.toList());으로 변경한다.<br><br>
 ![](https://i.imgur.com/ih0VgNM.png)
 
 

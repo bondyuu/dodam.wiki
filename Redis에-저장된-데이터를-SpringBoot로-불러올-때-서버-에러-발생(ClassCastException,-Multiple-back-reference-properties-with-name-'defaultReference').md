@@ -7,7 +7,7 @@
 - Jackson은 deserialize할 class에 대한 정보를 충분히 알지 못할 경우 LinkedHashMap을 default(기본값)로 사용해 작업을 수행합니다.
 
 # Solution of the Problem 1
-- ObjectMapper를 활용해 Jakson에게 deserialize할 class에 대한 정보를 알려주어야 합니다.<br><br>
+- ObjectMapper를 활용해 Jakson에게 deserialize할 class에 대한 정보를 알려 주어야 합니다.<br><br>
 ![](https://i.imgur.com/OWERkPU.png)<br>
 
 # Result of the Problem 1

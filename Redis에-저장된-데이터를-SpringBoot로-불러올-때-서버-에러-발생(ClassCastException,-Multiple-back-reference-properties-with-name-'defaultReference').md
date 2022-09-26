@@ -1,4 +1,8 @@
 # Trouble Shooting
+# Redis Data
+- Redis에 저장된 데이터는 아래 그림과 같습니다.<br><br>
+![](https://i.imgur.com/QYRtnnO.png)<br>
+
 # Problem 1
 - Redis에 저장된 데이터를 SpringBoot로 불러올 때  ClassCastException 에러 발생.<br><br>
 ![](https://i.imgur.com/JRZwJeH.png)<br>

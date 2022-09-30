@@ -18,12 +18,12 @@
 ![](https://i.imgur.com/aTKChsG.png)<br><br>
 - BE의 기존의 코드<br><br>
 ![](https://i.imgur.com/0oAFRJ3.png)<br><br>
-![](https://i.imgur.com/x0EbLvu.png)<br><br>
+![](https://i.imgur.com/tCzJCZO.png)<br><br>
 - BE의 수정한 코드<br><br>
 ![](https://i.imgur.com/vZEyOc7.png)<br>
 
 # Result of the Problem 1
-- 이미지 입력 없이 게시글(Post)을 생성할 경우 AWS S3에 저장되어 있는 기본 이미지 Url이 입력되고(게시글 **이미지업로드[dodam4]**에 해당), 이미지를 5개 이하 입력할 경우에도 입력된다.<br><br>
+- 이미지 입력 없이 게시글(Post)을 생성할 경우 AWS S3에 저장되어 있는 기본 이미지 Url이 입력되고(게시글 이미지업로드[dodam4]에 해당), 이미지를 5개 이하 입력할 경우에도 입력된다.<br><br>
 ![](https://i.imgur.com/rE9HzJ2.png)<br>
 
 # Reference of the Problem 1

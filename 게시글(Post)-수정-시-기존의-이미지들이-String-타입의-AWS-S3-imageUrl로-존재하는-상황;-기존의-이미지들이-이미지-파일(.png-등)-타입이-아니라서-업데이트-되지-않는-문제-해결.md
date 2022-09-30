@@ -16,9 +16,10 @@
 - PostRequestDto.java<br>
 ![](https://i.imgur.com/WQIjX8j.png)<br><br>
 - PostService.java에 updatePosts 메소드   
-![](https://i.imgur.com/rwhgqcV.png)
-![](https://i.imgur.com/B4gWQAu.png)
-![](https://i.imgur.com/U30e4Mv.png)<br>
+![](https://i.imgur.com/H8VTXj1.png)
+![](https://i.imgur.com/rtWRJHk.png)
+![](https://i.imgur.com/TQIThb8.png)
+![](https://i.imgur.com/LhJgiSX.png)<br>
 
 # Result of the Problem 1
 - Postman에서 정상 작동하며 FE와 연동 시 정상 작동한다.<br>

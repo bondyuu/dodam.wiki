@@ -15,7 +15,7 @@
 - BE의 PostRequestDto.java와 PostService.java에 updatePosts 메소드 로직을 아래 코드와 같이 변경한다.
 - PostRequestDto.java<br>
 ![](https://i.imgur.com/WQIjX8j.png)<br><br>
-- PostService.java에 updatePosts 메소드<br>   
+- PostService.java에 updatePosts 메소드   
 ![](https://i.imgur.com/rwhgqcV.png)
 ![](https://i.imgur.com/B4gWQAu.png)
 ![](https://i.imgur.com/U30e4Mv.png)<br>

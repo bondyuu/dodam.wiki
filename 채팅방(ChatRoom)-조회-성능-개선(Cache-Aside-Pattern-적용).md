@@ -26,6 +26,19 @@
 **[실제 서비스에서 채팅방 전체 목록 조회 속도를 2.04s → 740ms로 약 275% 개선했습니다.]**<br>
 ![](https://i.imgur.com/OktucLa.png)<br><br>
 ![](https://i.imgur.com/xtPRCth.png)<br>
+* * *
+# Technical Challenges and Failures 1
+- Jmeter를 활용해 성능 테스트를 진행했지만 실패했습니다.
+- JWT Token을 API에 입력하지 못해 실패했습니다.
+- Jmeter의 기본적인 기능을 정확히 이해해야 구현 가능하다고 생각합니다.<br><br>
+![](https://i.imgur.com/LKWyXOM.png)<br>
+
+# Technical Challenges and Failures 2
+- Spring Data Redis 대신에 Redis Client Redisson을 사용해 채팅 기능을 구현하려고 했습니다.
+- 숫자 1 ~ 50,000을 DB에 입력하는 동작을 3번 반복한 결과, Redisson이 Spring Data Redis보다 약 30% 정도 성능이 좋았습니다.
+- 하지만 Redisson의 경우 커뮤니티가 상대적으로 적고 처음 사용하기 어려웠습니다. 10일 동안 채팅 기능 구현에 애썼지만 결과적으로 포기하고 Spring Data Redis를 활용해 구현했습니다.
+- Spring Data Redis 숙달 후 Redis Client Lettuce, Redisson을 사용하는 것이 옳다고 생각합니다.<br><br>
+![](https://i.imgur.com/q6ytmfd.png)<br>
 
 # Reference of the Solution
 - 없음

@@ -18,9 +18,11 @@
 - 채팅방 전체 목록 조회 속도를 97ms → 12ms로 약 800% 개선했습니다.<br><br>
 ![](https://i.imgur.com/vRJGF8U.png)<br><br>
 ![](https://i.imgur.com/aysLX2D.png)<br>
+<hr>
 - 채팅방 상세 정보 조회 속도를 42ms → 12ms로 약 350% 개선했습니다.<br><br>
 ![](https://i.imgur.com/FQeYFaB.png)<br><br>
 ![](https://i.imgur.com/z3STG2e.png)<br>
+<hr>
 - 실제 서비스에서 채팅방 전체 목록 조회 속도를 2.04s → 740ms로 약 275% 개선했습니다.<br><br>
 ![](https://i.imgur.com/OktucLa.png)<br><br>
 ![](https://i.imgur.com/xtPRCth.png)<br>

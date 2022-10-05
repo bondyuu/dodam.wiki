@@ -1,6 +1,6 @@
 # Performance Improvement
 # Requirement
-- 사용자 경험을 위해 게시글 검색 및 조회 성능 개선해야 합니다.
+- 사용자 경험을 위해 게시글 검색 및 조회 성능을 개선해야 합니다.
 - 현재 게시글 조회 시 Pagination Slice 방식이 적용되어 있습니다.
 - Redis Caching을 적용하는 것은 비용 측면에서 비효율적입니다.
 - MySQL을 활용하면서 동시에 성능 개선이 필요합니다.<br>

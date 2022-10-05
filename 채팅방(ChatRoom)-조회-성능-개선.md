@@ -15,7 +15,7 @@
 # Result of the Solution with Postman and Insomnia
 - Postman과 Insomnia를 활용해 성능 테스트를 진행했습니다.
 - Redis Caching으로 채팅기록을 불러와 MySQL보다 빠른 로딩을 구현했습니다.
-- 채팅방 전체 목록 조회 속도를 97ms → 12ms로 약 800% 개선했습니다.<br><br>
+**[채팅방 전체 목록 조회 속도를 97ms → 12ms로 약 800% 개선했습니다.]**<br><br>
 ![](https://i.imgur.com/vRJGF8U.png)<br><br>
 ![](https://i.imgur.com/aysLX2D.png)<br>
 * * *

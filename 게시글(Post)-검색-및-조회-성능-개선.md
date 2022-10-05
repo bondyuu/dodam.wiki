@@ -18,7 +18,7 @@
 ![](https://i.imgur.com/mTc3ytZ.png)<br><br>
 - 추가로 테이블에 인덱스를 생성한 경우<br><br>
 ![](https://i.imgur.com/HdZfD3W.png)<br><br>
-- 게시글 검색 및 조회 성능(Throughut)을 141.5/sec → 178.8/sec 약 26% 개선했습니다.<br>
+- 게시글 검색 및 조회 성능(Throughput)을 141.5/sec → 178.8/sec 약 26% 개선했습니다.<br>
 
 # Reference of the Solution
 - 없음

@@ -23,10 +23,6 @@
 ![](https://i.imgur.com/FQeYFaB.png)<br><br>
 ![](https://i.imgur.com/z3STG2e.png)<br><br>
 * * *
-**[실제 서비스에서 채팅방 전체 목록 조회 속도를 2.04s → 740ms로 약 275% 개선했습니다.]**<br>
-![](https://i.imgur.com/OktucLa.png)<br><br>
-![](https://i.imgur.com/xtPRCth.png)<br>
-* * *
 # Technical Challenges and Failures1
 - Jmeter를 활용해 성능 테스트를 진행했지만 실패했습니다.
 - JWT Token을 API에 입력하지 못해 실패했습니다.

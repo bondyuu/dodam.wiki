@@ -10,7 +10,7 @@
 # How to improve performance (Cache Aside Pattern)
 - 비용과 대용량 데이터 저장을 고려해 MySQL로 CRUD를 설계하고, 성능과 사용자 경험 향상, Redis의 작은 저장 용량을 고려해 캐싱을 적용했습니다.
 - Redis의 한계 용량(512MB)을 고려할 때 Redis CRUD가 아니라 Redis Caching(Cache Aside Pattern)이 적합하다고 판단했습니다.<br><br>
-![](https://i.imgur.com/Zh7J4ny.png)<br>
+![image](https://user-images.githubusercontent.com/96328441/194078424-f46f5ab4-e8a5-4c87-88c8-091d305e2104.png)<br>
 
 # Result of the Solution with Postman and Insomnia
 - Postman과 Insomnia를 활용해 성능 테스트를 진행했습니다.
@@ -37,4 +37,4 @@
 ![](https://i.imgur.com/q6ytmfd.png)<br>
 
 # Reference of the Solution
-- 없음
+- [Caching Strategies and How to Choose the Right One:codeahoy](https://codeahoy.com/2017/08/11/caching-strategies-and-how-to-choose-the-right-one/)

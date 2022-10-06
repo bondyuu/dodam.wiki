@@ -12,7 +12,7 @@
 - Redis의 한계 용량(512MB)을 고려할 때 Redis CRUD가 아니라 Redis Caching(Cache Aside Pattern)이 적합하다고 판단했습니다.<br><br>
 ![image](https://user-images.githubusercontent.com/96328441/194078424-f46f5ab4-e8a5-4c87-88c8-091d305e2104.png)<br>
 
-# Result of the Solution with Postman and Insomnia
+# Result of the Solution with Postman
 - Postman과 Insomnia를 활용해 성능 테스트를 진행했습니다.
 - Redis Caching으로 채팅기록을 불러와 MySQL보다 빠른 로딩을 구현했습니다.<br><br>
 **[채팅방 전체 목록 조회 속도를 97ms → 12ms로 약 800% 개선했습니다.]**<br>
